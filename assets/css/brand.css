@@ -1,0 +1,39 @@
+/* BRAND TOKENS — replace values to exactly match your current visual identity.
+   Keep variable names; only change values. */
+:root{
+  /* Colors */
+  --bg: #fffaf2;          /* page background */
+  --ink: #1b1b1b;         /* primary text */
+  --muted: #6b5644;       /* secondary text */
+  --brand: #806041;       /* brand accent (buttons, links) */
+  --brand-ink: #ffffff;   /* text on brand background */
+  --surface: #ffffff;     /* cards / sections */
+  --ring: rgba(128,96,65,.35);
+
+  /* Typography */
+  --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+  /* Replace the above with your existing website's font stack. If you have a WOFF2, add @font-face in /assets/css/styles.css and preload it. */
+  --base-size: 16px;
+  --h1: clamp(2rem, 3vw + 1rem, 3.25rem);
+  --h2: clamp(1.5rem, 1.4vw + 1rem, 2rem);
+  --h3: clamp(1.125rem, 1vw + .75rem, 1.25rem);
+
+  /* Spacing — preserve your existing rhythm by adjusting these if needed */
+  --space-1: .5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2rem;
+  --radius: 16px;
+  --shadow: 0 10px 30px rgba(0,0,0,.07);
+}
+
+/* DO NOT change below unless layout must differ. Focus on tokens above. */
+html{scroll-behavior:smooth}
+body{margin:0; font-family:var(--font-sans); font-size:var(--base-size); color:var(--ink); background:var(--bg);}
+.text-brand{font-weight:700; letter-spacing:.02em; font-size:1.25rem; color:var(--ink);}
+a{color:var(--brand); text-decoration:none}
+a:hover{text-decoration:underline}
+.container{max-width:1100px; margin:0 auto; padding:0 var(--space-2);}
+.section{padding: var(--space-4) 0;}
+.grid-2{display:grid; gap:var(--space-3); grid-template-columns: 1fr; align-items:center;}
+@media(min-width:900px){.grid-2{grid-template-columns: 1fr 1fr;}}

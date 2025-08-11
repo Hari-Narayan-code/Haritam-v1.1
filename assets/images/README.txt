@@ -1,0 +1,1 @@
+Place optimized images here: hero.(avif|webp|jpg), about.(avif|webp|jpg), feat-*.{avif,webp,jpg}, menu-*.{avif,webp,jpg}, gal-*.{avif,webp,jpg}. Keep widths/heights as in index.html.

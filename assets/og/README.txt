@@ -1,0 +1,1 @@
+Place a 1200x630px image named hero-1200x630.jpg for Open Graph/Twitter cards.
